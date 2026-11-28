@@ -1,0 +1,1 @@
+# Lugatiman_EventRegistrationFormatter
